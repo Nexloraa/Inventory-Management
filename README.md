@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏭 Inventory Management System
 
 A complete inventory management system for electric control panel manufacturing units, built with FastAPI backend and React frontend.
